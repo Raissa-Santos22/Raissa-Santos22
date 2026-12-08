@@ -1,9 +1,9 @@
 <h1 align="center">🎓🧠Raissa Amorim dos Santos </h1>
-<p align="center">
+<h3 align="center">
   Estudante de Desenvolvimento de Sistemas |
   Interesse em Sistemas de Informação |
   Desenvolvimento de Software
-</p>
+</h3>
 
 ## 👩‍💻 Sobre mim
  - Sou estudante de Desenvolvimento de Sistemas integrado ao ensino médio na Etec Uirapuru, com interesse na área de programação e desenvolvimento de software. Minha trajetória acadêmica tem sido direcionada ao desenvolvimento de conhecimentos em tecnologia, programação e literatura.
