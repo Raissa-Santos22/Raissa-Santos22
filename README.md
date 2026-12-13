@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./Tecnologia%20em%20C%C3%B3digo%20Violeta.png" width="100%">
+  <img src="./Tecnologia%20em%20C%C3%B3digo%20Violeta.png" width="100%" height="350">
 </div>
 <h1 align="center">🎓🧠Raissa Amorim dos Santos </h1>
 <h3 align="center">
