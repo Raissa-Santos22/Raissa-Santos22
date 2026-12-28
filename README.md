@@ -105,14 +105,7 @@
         />
       </td>
       <td>
-        <img
-          src="https://github-stats-extended.vercel.app/api/top-langs/?username=Raissa-Santos22&layout=compact&hide_border=false&border_color=D8C5EA&bg_color=F8F4FC&title_color=8054A8&text_color=665477"
-          height="180"
-          alt="Linguagens mais utilizadas"
-        />
-      </td>
-    </tr>
-  </table>
+      <img src="https://streak-stats.demolab.com?user=Raissa-Santos22&theme=default&background=FFFFFF&ring=9370DB&fire=9370DB&currStreakLabel=9370DB&sideLabels=805AD5&dates=808080&border=E5D9F5"/>
 </div>
 
 
