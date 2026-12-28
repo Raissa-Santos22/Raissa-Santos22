@@ -65,27 +65,27 @@
    
 
 ---
-
 ### 💻 Linguagens e Tecnologias
 
 <div align="left">
-  <img src="https://img.shields.io/badge/HTML5-3b1d5e?style=flat&logo=html5&logoColor=e5d9f2" height="28" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-3b1d5e?style=flat&logo=css3&logoColor=e5d9f2" height="28" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-3b1d5e?style=flat&logo=javascript&logoColor=e5d9f2" height="28" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-3b1d5e?style=flat&logo=openjdk&logoColor=e5d9f2" height="28" alt="Java" />
-  <img src="https://img.shields.io/badge/C++-3b1d5e?style=flat&logo=cplusplus&logoColor=e5d9f2" height="28" alt="C++" />
-  <img src="https://img.shields.io/badge/MySQL-3b1d5e?style=flat&logo=mysql&logoColor=e5d9f2" height="28" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PHP-3b1d5e?style=flat&logo=php&logoColor=e5d9f2" height="28" alt="PHP" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="35" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="35" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="35" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="35" alt="Java" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="35" alt="C++" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="35" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" height="35" alt="PHP" />
 </div>
 
 ### 🛠️ IDEs e Ferramentas
 
 <div align="left">
-  <img src="https://img.shields.io/badge/VS%20Code-3b1d5e?style=flat&logo=visualstudiocode&logoColor=e5d9f2" height="28" alt="VS Code" />
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-3b1d5e?style=flat&logo=intellijidea&logoColor=e5d9f2" height="28" alt="IntelliJ IDEA" />
-  <img src="https://img.shields.io/badge/Arduino%20IDE-3b1d5e?style=flat&logo=arduino&logoColor=e5d9f2" height="28" alt="Arduino IDE" />
-  <img src="https://img.shields.io/badge/Android%20Studio-3b1d5e?style=flat&logo=androidstudio&logoColor=e5d9f2" height="28" alt="Android Studio" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" height="35" alt="VS Code" />
+  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" height="35" alt="IntelliJ IDEA" />
+  <img src="https://img.shields.io/badge/Arduino%20IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white" height="35" alt="Arduino IDE" />
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" height="35" alt="Android Studio" />
 </div>
+
 
           
 </div>
