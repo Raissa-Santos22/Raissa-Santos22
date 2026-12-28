@@ -91,6 +91,7 @@
 </div>
 
 ---
+
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
@@ -98,14 +99,16 @@
     <tr>
       <td>
         <img
-          src="https://github-readme-stats.vercel.app/api?username=Raissa-Santos22&show_icons=true&hide_border=true&bg_color=1E1B2E&title_color=C4A7E7&text_color=E6D9F2&icon_color=BFA2DB&ring_color=C4A7E7"
+          src="https://github-stats-extended.vercel.app/api?username=Raissa-Santos22&show_icons=true&hide_border=false&border_color=D8C5EA&bg_color=F8F4FC&title_color=8054A8&text_color=665477&icon_color=A78BCA"
           height="180"
+          alt="Estatísticas do GitHub"
         />
       </td>
       <td>
         <img
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raissa-Santos22&layout=compact&hide_border=true&bg_color=1E1B2E&title_color=C4A7E7&text_color=E6D9F2"
+          src="https://github-stats-extended.vercel.app/api/top-langs/?username=Raissa-Santos22&layout=compact&hide_border=false&border_color=D8C5EA&bg_color=F8F4FC&title_color=8054A8&text_color=665477"
           height="180"
+          alt="Linguagens mais utilizadas"
         />
       </td>
     </tr>
